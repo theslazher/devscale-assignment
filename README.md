@@ -1,2 +1,3 @@
-# devscale-assignment
-Assignment Bootcamp Devscale AI-Enabled Python Web Development - Batch 4
+Assignment #1
+- Create E2E Pipeline for generate topic using LLM, summaryze content, extract data.
+- Create simple chatbot
